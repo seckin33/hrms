@@ -108,7 +108,7 @@ private
     self.email = self.email.to_s.strip
     self.personal_email = self.personal_email.to_s.strip
     self.skype = self.skype.to_s.strip
-    self.linkedin = self.linkedin.to_s.chomp('/').strip
+    self.linkedin = self.linkedin.to_s.strip.gsub(/\/+$/, '')
     self.github = self.github.to_s.strip.split('?').first.to_s.strip
     self.name = self.name.to_s.strip
     self.telegram = self.telegram.to_s.strip
